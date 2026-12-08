@@ -1,7 +1,7 @@
 {
- "last_run_kst": "2026-12-07 09:50",
- "latest_day": "2026-12-07",
- "daily_count": 20,
+ "last_run_kst": "2026-12-08 16:29",
+ "latest_day": "2026-12-08",
+ "daily_count": 18,
  "schedule": "매일 한국시간 07:00 자동 수집 · 주 1회(일요일) 주간 리포트",
  "latest_weekly": {
   "date": "2026-12-07",
